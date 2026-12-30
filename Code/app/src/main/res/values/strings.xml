@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quản lý công việc</string>
+
+    <!-- Danh sách -->
+    <string name="list_title">Công việc của tôi</string>
+    <string name="add_task">Thêm công việc</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_priority">Ưu tiên: %1$s</string>
+    <string name="sort_nearest">Hạn gần trước</string>
+    <string name="sort_farthest">Hạn xa trước</string>
+    <string name="due_label">Hạn %1$s</string>
+    <string name="overdue">Quá hạn</string>
+    <string name="has_reminder">Có nhắc việc</string>
+    <string name="delete_task">Xóa công việc</string>
+    <string name="mark_done">Đánh dấu hoàn thành %1$s</string>
+    <string name="empty_title">Chưa có công việc nào</string>
+    <string name="empty_text">Bấm nút bên dưới để thêm việc đầu tiên.</string>
+    <string name="empty_filter_title">Không có việc nào khớp</string>
+    <string name="empty_filter_text">Thử đổi trạng thái hoặc mức ưu tiên đang lọc.</string>
+    <string name="clear_filter">Bỏ lọc</string>
+    <string name="load_error_title">Không đọc được dữ liệu</string>
+    <string name="load_error_text">Có lỗi khi mở danh sách công việc.</string>
+    <string name="retry">Thử lại</string>
+    <string name="loading">Đang tải</string>
+
+    <!-- Thêm, sửa -->
+    <string name="edit_title_new">Thêm công việc</string>
+    <string name="edit_title_old">Sửa công việc</string>
+    <string name="back">Quay lại</string>
+    <string name="field_title">Tên công việc *</string>
+    <string name="field_description">Mô tả</string>
+    <string name="field_date">Ngày hạn *</string>
+    <string name="field_time">Giờ hạn *</string>
+    <string name="field_priority">Mức ưu tiên</string>
+    <string name="field_status">Trạng thái</string>
+    <string name="pick_date">Chọn ngày hạn</string>
+    <string name="pick_time">Chọn giờ hạn</string>
+    <string name="save">Lưu</string>
+    <string name="ok">Chọn</string>
+    <string name="cancel">Hủy</string>
+
+    <string name="priority_low">Thấp</string>
+    <string name="priority_medium">Vừa</string>
+    <string name="priority_high">Cao</string>
+    <string name="status_todo">Chưa làm</string>
+    <string name="status_doing">Đang làm</string>
+    <string name="status_done">Đã xong</string>
+
+    <!-- Nhắc việc -->
+    <string name="reminder">Nhắc tôi</string>
+    <string name="reminder_hint">Gửi thông báo một lần trước hạn</string>
+    <string name="reminder_when">Thời điểm nhắc</string>
+    <string name="remind_on_time">Đúng giờ hạn</string>
+    <string name="remind_5_min">Trước 5 phút</string>
+    <string name="remind_10_min">Trước 10 phút</string>
+    <string name="remind_30_min">Trước 30 phút</string>
+    <string name="remind_1_hour">Trước 1 giờ</string>
+    <string name="remind_1_day">Trước 1 ngày</string>
+    <string name="permission_title">Cho phép gửi thông báo</string>
+    <string name="permission_text">App cần quyền thông báo để nhắc bạn khi công việc sắp đến hạn. Không cho phép thì bạn vẫn dùng được các phần còn lại.</string>
+    <string name="permission_continue">Tiếp tục</string>
+    <string name="permission_denied">Thông báo của app đang tắt nên sẽ không có nhắc việc. Bạn vẫn lưu công việc bình thường.</string>
+    <string name="open_settings">Mở cài đặt</string>
+    <string name="channel_name">Nhắc việc</string>
+    <string name="reminder_text">Đến hạn lúc %1$s</string>
+
+    <!-- Hỏi lại khi xóa -->
+    <string name="delete_question">Xóa công việc này?</string>
+    <string name="delete_text">\"%1$s\" sẽ bị xóa hẳn, không lấy lại được.</string>
+    <string name="delete">Xóa</string>
+
+    <!-- Báo kết quả -->
+    <string name="msg_added">Đã thêm công việc</string>
+    <string name="msg_updated">Đã lưu thay đổi</string>
+    <string name="msg_deleted">Đã xóa công việc</string>
+    <string name="msg_done">Đã đánh dấu hoàn thành</string>
+    <string name="msg_undone">Đã chuyển về chưa làm</string>
+    <string name="msg_not_found">Công việc này không còn nữa</string>
+    <string name="msg_open_failed">Không mở được công việc, thử lại sau</string>
+    <string name="msg_save_failed">Không lưu được, thử lại sau</string>
+
+    <!-- Lỗi nhập -->
+    <string name="error_title_empty">Nhập tên công việc</string>
+    <string name="error_title_long">Tên tối đa 100 ký tự</string>
+    <string name="error_date_empty">Chọn ngày hạn</string>
+    <string name="error_time_empty">Chọn giờ hạn</string>
+    <string name="error_due_past">Hạn phải sau giờ hiện tại</string>
+    <string name="error_reminder_past">Giờ nhắc này đã qua, chọn mốc gần hạn hơn</string>
+</resources>
